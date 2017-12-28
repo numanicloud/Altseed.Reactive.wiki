@@ -1,10 +1,10 @@
-`ReactiveTextureObject2D`は、`OnUpdate`などのイベントが発生した際に実行する処理を登録することのできる`TextureObject2D`です。
+`ReactiveTextureObject2D` は、`OnUpdate` などのイベントが発生した際に実行する処理を登録することのできる `TextureObject2D` です。
 
-`ReactiveTextureObject2D`は`Altseed.Reactive.Object`パッケージに含まれています。
+`ReactiveTextureObject2D` は`Altseed.Reactive.Object` パッケージに含まれています。
 
 # サンプルコード
 
-`ReactiveTextureObject2D`を使うと、クラスを作らなくても`OnUpdate`イベントの発生時に処理を実行することができます。
+`ReactiveTextureObject2D` を使うと、クラスを作らなくても `OnUpdate` イベントの発生時に処理を実行することができます。
 
 ```csharp
 using System;
@@ -37,21 +37,24 @@ class Program
 }
 ```
 
+## 実行結果
+![実行結果](images/ReactiveTextureObject2D.gif)
+
 ## 解説
 
-以下の部分で、`OnUpdate`イベントの発生時に行う処理を登録しています。
+以下の部分で、`OnUpdate` イベントの発生時に行う処理を登録しています。
 
 ```csharp
 obj.OnUpdateEvent
     .Subscribe(x => obj.Position += new asd.Vector2DF(1, 0));
 ```
 
-`ReactiveTextureObject2D.OnUpdateEvent`は`IObservable<float>`型のプロパティで、`Subscribe`メソッドを呼び出すことによって`OnUpdate`イベントが発生したときに呼ばれる関数を登録することができます。
+`ReactiveTextureObject2D.OnUpdateEvent` は `IObservable<float>` 型のプロパティで、`Subscribe` メソッドを呼び出すことによって `OnUpdate` イベントが発生したときに呼ばれる関数を登録することができます。
 
-`Subscribe`メソッドは引数として関数を受け取ります。ここでは、以下の[ラムダ式](http://ufcpp.net/study/csharp/sp3_lambda.html)によって無名の関数をこの場で作っています。
+`Subscribe` メソッドは引数として関数を受け取ります。ここでは、以下の[ラムダ式](http://ufcpp.net/study/csharp/sp3_lambda.html)によって無名の関数をこの場で作っています。
 
 ```csharp
 x => obj.Position += new asd.Vector2DF(1, 0)
 ```
 
-このラムダ式は、`obj`オブジェクトを右に少しづつ動かすための関数を作っています。これが`OnUpdate`ごとに呼ばれることで、オブジェクトが右に動く挙動を実現しています。
+このラムダ式は、`obj` オブジェクトを右に少しづつ動かすための関数を作っています。これが `OnUpdate` ごとに呼ばれることで、オブジェクトが右に動く挙動を実現しています。

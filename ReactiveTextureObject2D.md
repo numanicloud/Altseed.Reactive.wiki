@@ -1,6 +1,15 @@
 `ReactiveTextureObject2D` は、`OnUpdate` などのイベントが発生した際に実行する処理を登録することのできる `TextureObject2D` です。
 
-`ReactiveTextureObject2D` は`Altseed.Reactive.Object` パッケージに含まれています。
+`ReactiveTextureObject2D` は `Altseed.Reactive.Object` パッケージに含まれています。
+
+# メンバー
+
+|名前|解説|
+|---|---|
+|OnUpdateEvent|このオブジェクトが更新されるときに呼ばれるイベントを登録できます。|
+|OnDisposeEvent|このオブジェクトが破棄されるときに呼ばれるイベントを登録できます。|
+|OnAddedEvent|このオブジェクトがレイヤーに登録されたときに呼ばれるイベントを登録できます。|
+|OnRemovedEvent|このオブジェクトがレイヤーから登録解除されたときに呼ばれるイベントを登録できます。|
 
 # サンプルコード
 

@@ -18,9 +18,9 @@
 ```csharp
 using System;
 
-class ReactiveLayer2DTest
+class Program
 {
-    public void Run()
+    static void Main(string[] args)
     {
         asd.Engine.Initialize("ReactiveLayer2DTest", 640, 480, new asd.EngineOption());
 
@@ -44,8 +44,6 @@ class ReactiveLayer2DTest
         // レイヤーが更新された直後に実行する関数を登録する。
         layer.OnUpdatedEvent
             .Subscribe(x => obj.Position += new asd.Vector2DF(1, 0));
-
-        asd.Engine.CaptureScreenAsGifAnimation("Output/ReactiveLayer2DTest.gif", 60, 0.5f, 0.5f);
 
         while (asd.Engine.DoEvents())
         {

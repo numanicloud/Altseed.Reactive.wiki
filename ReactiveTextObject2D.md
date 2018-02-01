@@ -55,8 +55,8 @@ class Program
 
 ## 実行結果
 
-![実行結果](../images/ReactiveTextObject2DTest.gif)
+![実行結果](images/ReactiveTextObject2DTest.gif)
 
 ## 解説
 
-[ReactiveTextureObject2Dのサンプル](./ReactiveTextureObject2D.md) の解説をご覧ください。
+[ReactiveTextureObject2Dのサンプル](ReactiveTextureObject2D) の解説をご覧ください。

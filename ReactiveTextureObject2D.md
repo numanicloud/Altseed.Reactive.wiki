@@ -48,7 +48,7 @@ class Program
 ```
 
 ## 実行結果
-![実行結果](../images/ReactiveTextureObject2D.gif)
+![実行結果](images/ReactiveTextureObject2D.gif)
 
 ## 解説
 

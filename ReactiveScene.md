@@ -126,7 +126,7 @@ class Program
 
 ## 実行結果
 
-![実行結果](../images/ReactiveSceneTest.gif)
+![実行結果](images/ReactiveSceneTest.gif)
 
 ## 解説
 

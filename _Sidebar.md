@@ -5,4 +5,5 @@
 * [ReactiveTextureObject2D](ReactiveTextureObject2D)
 * [ReactiveTextObject2D](ReactiveTextObject2D)
 * [ReactiveGeometryObject2D](ReactiveGeometryObject2D)
+* [ReactiveLayer2D](ReactiveLayer2D)
 * [ReactiveScene](ReactiveScene)

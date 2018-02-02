@@ -14,6 +14,8 @@
 
 # サンプルコード
 
+`ReactiveTextObject2D` を使うと、継承したクラスを作らなくても `OnUpdate` イベントの発生時に処理を実行することができます。
+
 ```csharp
 using System;
 

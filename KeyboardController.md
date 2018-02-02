@@ -13,6 +13,8 @@
 # サンプルコード
 
 ```csharp
+using Altseed.Reactive.Input;
+
 class Program
 {
     // 操作を表す列挙体
@@ -49,7 +51,7 @@ class Program
         asd.Engine.AddObject2D(attack);
 
         // コントローラーを初期化
-        var input = new Altseed.Reactive.Input.KeyboardController<Control>();
+        var input = new KeyboardController<Control>();
 
         // 操作とキーを結びつける
         input.BindKey(asd.Keys.Left, Control.Left);		// 左キーを左移動に結びつける
@@ -60,10 +62,10 @@ class Program
         while (asd.Engine.DoEvents())
         {
             // 押しているキーに対応づいた文字列だけを表示する
-            left.IsDrawn = input.GetState(Control.Left) == Reactive.Input.InputState.Hold;
-            right.IsDrawn = input.GetState(Control.Right) == Reactive.Input.InputState.Hold;
-            jump.IsDrawn = input.GetState(Control.Jump) == Reactive.Input.InputState.Hold;
-            attack.IsDrawn = input.GetState(Control.Attack) == Reactive.Input.InputState.Hold;
+            left.IsDrawn = input.GetState(Control.Left) == InputState.Hold;
+            right.IsDrawn = input.GetState(Control.Right) == InputState.Hold;
+            jump.IsDrawn = input.GetState(Control.Jump) == InputState.Hold;
+            attack.IsDrawn = input.GetState(Control.Attack) == InputState.Hold;
 
             asd.Engine.Update();
         }

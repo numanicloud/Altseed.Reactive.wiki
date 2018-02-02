@@ -3,10 +3,14 @@
 
 # クラス紹介
 
-`Altseed.Reactive.Object`
+Altseed.Reactive.Object
 
 * [ReactiveTextureObject2D](ReactiveTextureObject2D)
 * [ReactiveTextObject2D](ReactiveTextObject2D)
 * [ReactiveGeometryObject2D](ReactiveGeometryObject2D)
 * [ReactiveLayer2D](ReactiveLayer2D)
 * [ReactiveScene](ReactiveScene)
+
+Altseed.Reactive.Input
+
+* [KeyboardController](KeyboardController)

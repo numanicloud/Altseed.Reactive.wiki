@@ -11,3 +11,8 @@ Altseed.Reactiveの他のライブラリで使う様々な機能が内包され�
 [NuGet Gallery](https://www.nuget.org/packages/Altseed.Reactive.Object/)
 
 Altseedのオブジェクトシステムをリアクティブプログラミングに適した形に拡張したクラス群を含んでいます。
+
+# Altseed.Reactive.Input パッケージ
+[NuGet Gallery](https://www.nuget.org/packages/Altseed.Reactive.Input/)
+
+キーボード、ゲームパッドによる入力の取扱いを便利にするクラス群を含んでいます。キーコンフィグなどの実装の助けになります。
